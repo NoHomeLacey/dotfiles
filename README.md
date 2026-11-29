@@ -7,3 +7,7 @@ You may also be interested in my [Mac Development Ansible Playbook](https://gith
 ## License
 
 MIT / BSD
+
+## macOS helpers
+
+- [`macos/tile-windows.applescript`](macos/tile-windows.applescript): tiles Hermes (left top 2/3), iTerm2 (left bottom 1/3) and Safari (right half), with a hotkey via Shortcuts. See [macos/README.md](macos/README.md).
